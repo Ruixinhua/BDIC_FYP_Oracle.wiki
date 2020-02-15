@@ -6,3 +6,6 @@
 - Cycle-GAN paper: 
   - [Unpaired Image-to-Image Translation using Cycle-Consistent Adversarial Networks.](http://openaccess.thecvf.com/content_ICCV_2017/papers/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.pdf) In ICCV 2017
   - [Image-to-Image Translation with Conditional Adversarial Networks.](http://openaccess.thecvf.com/content_cvpr_2017/papers/Isola_Image-To-Image_Translation_With_CVPR_2017_paper.pdf) In CVPR 2017
+- [Multi-Task Modeling of Phonographic Languages:
+Translating Middle Egyptian Hieroglyphs](http://www.cl.uni-heidelberg.de/statnlpgroup/publications/IWSLT2019.pdf)
+  - multi-task learning (due to data sparsity problem)
