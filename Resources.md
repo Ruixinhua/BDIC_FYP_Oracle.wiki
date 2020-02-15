@@ -9,3 +9,4 @@
 - [Multi-Task Modeling of Phonographic Languages:
 Translating Middle Egyptian Hieroglyphs](http://www.cl.uni-heidelberg.de/statnlpgroup/publications/IWSLT2019.pdf)
   - multi-task learning (due to data sparsity problem)
+  - using machine translation framework [Joey NMT](https://github.com/joeynmt/joeynmt)(neural toolkit written in Pytorch)
